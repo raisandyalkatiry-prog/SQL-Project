@@ -65,4 +65,4 @@ Berdasarkan perbandingan hasil **Evaluasi Kategori (Poin 3)** dan **Analisis Rev
 ---
 
 ## 🛠️ Tools & Environment
-* **Data Warehouse:** Google BigQuery (Sandbox
+* **Data Warehouse:** Google BigQuery 
