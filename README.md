@@ -16,3 +16,4 @@ Tabel yang dianalisis:
 ---
 
 ## Pertanyaan Bisnis 
+https://console.cloud.google.com/bigquery?sq=724966768458:9857975c230d4bc8916e127a6d744d91
